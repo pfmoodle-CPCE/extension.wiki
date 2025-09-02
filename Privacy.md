@@ -1,5 +1,4 @@
-# English
-CPCE SAML SSL Plugin – Privacy and Usage Statement
+# CPCE SAML SSL Plugin – Privacy and Usage Statement
 
 The CPCE SAML SSL Plugin is free software provided exclusively for educational use by staff and students of the College of Professional and Continuing Education (CPCE). We value and respect your privacy. Your data is never shared with third parties.
 
