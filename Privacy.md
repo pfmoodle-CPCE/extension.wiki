@@ -1,11 +1,16 @@
 # English
-CPCE SAML SSL Plugin is free software for College of Professional and Continuing Education Staff and Student educational use. We care about your privacy as much as you do. We don't share your data with anyone.
+CPCE SAML SSL Plugin – Privacy and Usage Statement
+
+The CPCE SAML SSL Plugin is free software provided exclusively for educational use by staff and students of the College of Professional and Continuing Education (CPCE). We value and respect your privacy. Your data is never shared with third parties.
 
 Authentication
-CPCE SAML SSL Plugin will ask to single sign-on for authentication purpose only. CPCE SAML SSL Plugin don't track your activity or other information.
+The plugin facilitates secure single sign-on (SSO) authentication solely for identity verification purposes. It does not monitor, collect, or track user activity or any other personal information.
 
 Proxy
-CPCE SAML SSL Plugin does not implement any proxy protocol. Instead, CPCE SAML SSL Plugin tells the browser about the proxy to use for each request and let the browser do its job. We don't modify any web request or response in any way. We don't insert ads or other scripts into pages. We promise that we won't send your request to any other server.
+The plugin itself does not implement any proxy protocol. Instead, it instructs the browser which proxy server to use for each request, allowing the browser to manage the connection directly. We do not alter, intercept, or modify any web requests or responses, nor do we insert advertisements or scripts into web pages. Your requests are never redirected to external servers.
 
-CPCE SAML SSL Plugin connects to proxy servers of CPCE only. All CPCE proxy servers are under CPCE administration and monitoring.
+CPCE Proxy Servers
+The plugin connects exclusively to CPCE-managed proxy servers. All such servers are operated, maintained, and monitored under the administration of CPCE to ensure security and reliability.
+
+
 
